@@ -39,12 +39,12 @@ html{
     border-bottom:5px solid transparent;
 
     // 过渡效果
-    transition: all .3s linear;
+    transition: all .2s linear;
 
     // & == a 元素自己本身  hover 悬停的意思
     &:hover{
       border-bottom:5px solid #fcac45;
-      transform:scale(1.1);
+      transform:scale(1.05);
     }
   }
 
@@ -125,5 +125,1101 @@ html{
 
 // 关于我们About
 .about{
+  padding:6em 0em;
+  
+  .container{
+    display: flex;
+
+    .left{
+      flex-shrink: .5;
+      
+      
+    }
+    .right{
+     
+      .title{
+        font-family: OSlight;
+        margin-bottom: .5em;
+        font-size: 1.5em;
+        text-transform: uppercase;
+      }
+
+      .subtitle{
+        font-family: OSLight;
+        margin-bottom: 1em;
+        font-size: 2.5em;
+        text-transform: uppercase;
+        color:#000;
+
+        // 强制让文字只能在一行显示
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+
+        span.first{
+          display: inline-block;
+          padding-bottom:.3em;
+          border-bottom:5px solid #fcac45;
+        }
+
+        span.second{
+          font-family: OSBlod;
+        }
+        
+      }
+
+      .content{
+        color: #797979;
+        font-size: 1.2em;
+        font-family: OSLtalic;
+        margin-bottom:2em;
+      }
+
+      .list{
+        color: #797979;
+        font-size: 1.2em;
+        margin-bottom: 2em;
+
+        span:first-child{
+          top:2px;
+        }
+
+        span:last-child{
+          font-family: OSBold;
+        }
+      }
+
+      .button{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        text-align: center;
+        width: 20em;
+        padding:1em 2em;
+        border:1px solid #797979;
+        border-radius: 3px;
+        cursor: pointer;
+        transition:all linear .3s;
+
+        &:hover{
+          transform:translateY(-10px);
+          box-shadow: 0px 5px 5px 5px #737373;
+        }
+
+        span:first-child{
+          top:2px;
+          margin-right: 1em;
+        }
+
+        span:last-child{
+          font-family: OSBold;
+        }
+      }
+    }  
+  } 
+}
+
+.team{
   padding: 70px 0px;
+  background-color: #111111;
+
+  .title{
+    font-size: 3em;
+    color: #fff;
+    text-align: center;
+    text-transform: uppercase;
+    font-family: OSLight;
+    margin-bottom: 3em;
+
+    span.first{
+      display: inline-block;
+      position: relative;
+      padding-bottom:.6em;
+      font-family: OSBlod;
+      
+    }
+
+    span.first::before,
+    span.first::after {
+      content: "";
+      position: absolute;
+      left: 50%;               /* 先定位到中间 */
+      transform: translateX(-50%);
+      width: 100%;
+      height: 4px;              /* 线条粗细 */
+      background: #fcac45;      /* 线条颜色 */
+    }
+
+    span.first::before {
+      bottom: 0;                /* 第一条线贴底 */
+    }
+
+    span.first::after {
+      bottom: -8px;
+      width: 70%;               /* 第二条线，往下移一点（间隔大小自己调） */
+      
+    }
+
+    span.second{
+      font-family: OSBlod;
+    }
+  }
+
+  .list{
+    display:flex;
+    justify-content: space-between;
+    margin-bottom:5em;
+    text-align: center;
+
+    .item{
+      width: 20%;
+
+      .cover{
+        width:70%;
+        margin:0 auto;
+        border-radius: 100px;
+        overflow: hidden;
+        margin-bottom:1em;
+        
+        transition:all linear .3s;
+
+        &:hover{
+          transform:translateY(-10px);
+          box-shadow: 0px 20px 10px 10px #797979;
+        }
+      }    
+    }
+
+    .box{
+      text-align: center;
+      color: #fff;
+
+      p:first-child{
+        font-size:1.3em;
+        font-family: OSBold;
+      }
+
+      p:nth-child(2){
+        margin-bottom: 2em;
+      }
+    }
+  }
+
+  .more{
+    width: 100%;
+    text-align: center;
+
+    span{
+      display: inline-block;
+      width:1em;
+      height:1em;
+      background:#fff;
+      transition: all linear .3s;
+      cursor: pointer;
+      margin: 0 .5em;
+
+      &:hover{
+        background:#fcac45;
+      }
+    }
+  }
+  // 最大为600px的时候 改成垂直的排列方式
+  @media screen and (max-width:600px){
+    &{
+      padding:6em 0em 3em;
+    }
+
+    .list{
+      display: block;
+      margin-bottom:3em;
+
+      .item{
+        width:100%;
+        display: flex;
+        margin-bottom:1.3em;
+
+        .cover{
+          border-radius: 0px;
+          width:50%;
+          margin-right:2%;
+        }
+
+        .box{
+          text-align: left;
+
+          p:nth-child(2){
+            margin-bottom: 1em;
+          } 
+        }
+      }
+    }
+  }
+}
+
+.service{
+  background-color: #fff;
+  padding: 70px 0;
+
+  .title{
+    font-size: 3em;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: OSLight;
+    background:url('../images/title-background.png') no-repeat center bottom;
+    padding-bottom:.8em;
+    margin-bottom:1.5em;
+
+    span{
+      font-family: OSBlod;
+    }
+  }
+
+  .subtitle{
+    font-size: 1em;
+    text-align: center;
+    font-family: OSLight;
+    margin-bottom: 4em;
+  }
+
+  .list{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom:5em;
+
+    .item{
+      width: 23%;
+      align-items: center;    //好像没用。是给子容器用的
+      text-align: center;
+
+
+      .cover{
+        width: 40%;
+        border-radius: 50%;
+        border: 4px solid #fcac45;
+        margin-bottom: 2em;
+      }
+
+      p.ser_name{
+        font-family: OSBlod;
+        font-size: 1.5em;
+        font-weight: 500;
+        margin-bottom: 1em;
+      }
+
+      p{
+        font-family: OSLight;
+      }
+    }
+  }
+
+  @media screen and (max-width:700px){
+    &{
+      padding:6em 0em 3em;
+    }
+
+    .title{
+      font-size: 2em;
+      padding-bottom:1em;
+      margin-bottom:1em;
+    }
+
+    .subtitle{
+      font-size: 1em;
+      margin-bottom: 3em;
+    }
+
+    .list{
+      display: block;
+      margin-bottom:2em;
+
+      .item{
+        width: 100%;
+        display: flex;
+        align-items: center;
+
+        .cover{
+          width:30%;
+          margin-right:1em;
+          border-radius: 50%;
+          border: 1px solid #fcac45;
+          margin-top: 10%;
+        }
+
+        .box{
+          p.ser_name{
+            margin-bottom: .5em;
+          }
+        } 
+        
+        &.rev {
+          flex-direction: row-reverse;
+
+          .cover {
+            /* 翻转后图片在右，保证间距正确 */
+            margin-left: 1em;
+            margin-right: 0;
+          }
+        }
+      }
+    }
+  }
+}
+
+.client{
+  align-items: center;
+  background-color: #111111;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  padding: 30px 0;
+
+  .title{
+    font-size: 3em;
+    font-family: OSLight;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 50;
+    letter-spacing: 1px;
+    background:url('../images/title-background.png') no-repeat center bottom;
+    padding-bottom: .8em;
+    margin-bottom: 2em;
+
+
+    span{
+      font-family: OSBlod;
+      font-weight: 400;
+
+    }
+  }
+
+  .picture{
+    display: flex;
+    justify-content: center;
+    padding: 4em 0;
+
+    img{
+      padding: 0 2%;
+    }
+  }
+
+  .more{
+    width:100%;
+    text-align: center;
+    padding: 40px 0;
+
+    span{
+      display: inline-block;
+      width:1em;
+      height:1em;
+      background:#fff;
+      transition: all linear .3s;
+      cursor: pointer;
+      margin: 0 .5em;
+
+      &:hover{
+        background:#fcac45;
+      }
+    }
+  }
+
+  @media screen and (max-width:1060px) {
+    .container{
+      padding: 6em 0 3em;
+    }
+
+    .title{
+      font-size: clamp(2em, 6vw, 3em);
+      margin-bottom: 1em; 
+
+      p{
+        padding-bottom: .5em;
+      }
+    }
+
+    .picture{
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      padding: 2.5em 0;
+
+      img{
+        padding: 1em 0;
+      }
+
+    }
+    
+  }
+}
+
+.portfolio{
+  background-color: #fff;
+  margin: 40px 0;
+
+  .title{
+    font-size: 3em;
+    font-family: OSLight;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: 100;
+    letter-spacing: 1px;
+    background:url('../images/title-background.png') no-repeat center bottom;
+    padding-bottom: .8em;
+    margin-bottom: 1em;
+
+    span{
+      font-family: OSBlod;
+      font-weight: 400;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 2em;
+    }
+  }
+
+  .subtitle{
+    font-size: 1em;
+    font-family: OSLtalic;
+    text-align: center; 
+    color: #a6a6a6;
+    letter-spacing: .7px;
+    padding:0 1em 7em;
+
+    @media (max-width: 768px) {
+      padding:0 1em 5em;
+    }
+  }
+
+  .navi{
+    font-size: 1.2em;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 2em;
+    align-items: center;
+    
+
+    .left{
+      // text-align: left;
+      text-transform: uppercase;
+    }
+
+    .right {
+      a {
+        text-decoration: none;
+        color: #555;
+        margin: 0 8px;
+        position: relative;
+        transition: color 0.3s;
+
+        &:hover {
+          color: #000; // 悬停变深
+        }
+
+        &:not(:last-child)::after {
+          content: "|";     // 分隔符
+          margin-left: 8px;
+          color: #ccc;
+        }
+      }
+
+      .dropdown-menu{
+        left: auto;      // 取消默认 left 0
+        right: 0;        // 右对齐
+        top: 100%;       // 从按钮下方开始
+        margin-top: 2px; // 可微调
+
+      }
+    }
+    @media (max-width: 768px) {  
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 .5em;
+
+      .right {
+        display: flex;
+        flex-direction: column;    // 菜单纵向排列
+        width: auto;               // 避免占满整行
+        margin-top: 0;
+
+        a {
+          display: block;
+          margin: 5px 0;
+
+          &:not(:last-child)::after {
+            content: ""; // 去掉竖直列表的分隔符
+          }
+        }
+      }
+    } 
+  }
+
+  .photo_wall{ 
+
+    .row{
+      padding-bottom: 2em;
+    }
+
+    .photo_item{
+      display: flex;
+      justify-content: center;
+      position: relative;   // 作为定位参考
+      overflow: hidden;     // 避免 mask 溢出
+
+      .mask {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(11, 11, 11);  // 半透明黑背景
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;     
+
+        opacity: 0;          // 默认隐藏
+        transform: translateY(-100%);   // 默认在底部外面
+        transition: transform 0.5s ease-in-out;
+
+        .title{
+          font-size: 1.5em;
+          font-family: OSBlod;
+          font-weight: 400;
+          letter-spacing: normal;
+          color: #fff;
+          background-image: none;
+          padding-top: .3em;
+          margin: 0;
+          margin: 0;
+        }
+
+        .desc{
+          font-size: 1em;
+          font-family: OSBlod;
+          font-weight: 400;
+          color: #a6a6a6;
+          padding-bottom: 1em;
+        }
+
+        .plus{
+          // 要先给一个正方形边框，不然就只是由字体撑开
+          width: 50px;               /* 固定宽度 */
+          height: 50px;              /* 固定高度（正方形） */
+          border: 2px solid #fcac45;
+          border-radius: 100%;
+          padding: 0;
+          font-size: 3em;
+          text-align: center;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+
+        }
+      }
+
+      &:hover .mask {
+        opacity: 1;          // 鼠标悬停时显示
+        transform: translateY(0);      // 悬停时“上移”进入
+      }
+    
+
+    }
+  }
+
+  .carousel{
+    padding-bottom: 2em;
+
+    .col-xs-6, .col-sm-6, .col-lg-3 {
+      padding: 1.6em .5em; 
+      /* 把间距放到栅格列上而不是item，
+         不然item padding时mask跟随的是栅格 */
+    }
+    
+    .photo_item{
+      display: flex;
+      justify-content: center;
+      position: relative;   // 作为定位参考
+      overflow: hidden;     // 避免 mask 溢出
+      // padding: 1.6em .5em;   
+
+      .img_wrap {
+        position: relative;
+        display: inline-block; /* 紧贴图片尺寸 */
+
+        img {
+          display: block;
+          width: 100%;
+          height: auto;
+        }
+
+        .mask {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(11, 11, 11);  // 半透明黑背景
+          color: #fff;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;     
+
+          opacity: 0;          // 默认隐藏
+          transform: translateY(-100%);   // 默认在底部外面
+          transition: transform 0.5s ease-in-out;
+
+          .title{
+            font-size: 1.5em;
+            font-family: OSBlod;
+            font-weight: 400;
+            letter-spacing: normal;
+            color: #fff;
+            background-image: none;
+            padding-top: .3em;
+            margin: 0;
+            margin: 0;
+          }
+
+          .desc{
+            font-size: 1em;
+            font-family: OSBlod;
+            font-weight: 400;
+            color: #a6a6a6;
+            padding-bottom: 1em;
+          }
+
+          .plus{
+            // 要先给一个正方形边框，不然就只是由字体撑开
+            width: 50px;               /* 固定宽度 */
+            height: 50px;              /* 固定高度（正方形） */
+            border: 2px solid #fcac45;
+            border-radius: 100%;
+            padding: 0;
+            font-size: 3em;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+          }
+        }
+
+        &:hover .mask {
+          opacity: 1;          // 鼠标悬停时显示
+          transform: translateY(0);      // 悬停时“上移”进入
+        }
+      }
+    }
+
+    .carousel-indicators{
+      position: absolute;
+      bottom: 20px;
+      li{
+        border: 1px solid #111;
+
+
+        &.active {
+          background-color: #111111; // 当前页颜色
+        }
+      }
+    }
+
+    .carousel-control.right{
+      background-image: none;
+    }
+    .carousel-control.left{
+      background-image: none;
+    }
+
+    .glyphicon-chevron-left,
+    .glyphicon-chevron-right{
+      color: #111;
+      margin-bottom: 2em;
+    }
+
+  }
+}
+
+.testimonials{
+  align-items: center;
+  background-color: #111111;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  padding: 30px 0;
+
+  .title{
+    font-size: 3em;
+    font-family: OSLight;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 50;
+    letter-spacing: 1px;
+    background:url('../images/title-background.png') no-repeat center bottom;
+    padding-bottom: .8em;
+    margin-bottom: 2em;
+
+    span{
+      font-family: OSBlod;
+      font-weight: 400;
+    }
+  }
+  
+  .content{
+    font-size: 1.3em;
+    font-family: OSBlod;
+    text-align: center;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: .8em 2em;
+  }
+
+  .people{
+    font-size: 1.3em;
+    font-family: OSLight;
+    text-align: center;
+    color: #a6a6a6;
+    text-transform: uppercase;
+    font-weight: 300;
+    padding: 3em 1em;
+    text-transform: none;
+
+    span{
+      font-family: OSBlod;
+      font-weight: 500;
+    }
+  }
+
+
+
+  .more{
+    width:100%;
+    text-align: center;
+    padding: 40px 0;
+
+    span{
+      display: inline-block;
+      width:1em;
+      height:1em;
+      background:#fff;
+      transition: all linear .3s;
+      cursor: pointer;
+      margin: 0 .5em;
+
+      &:hover{
+        background:#fcac45;
+      }
+    }
+  }
+
+  @media screen and (max-width:1060px) {
+    .container{
+      padding: 6em 0 3em;
+    }
+
+    .title{
+      font-size: clamp(2em, 6vw, 3em);
+      margin-bottom: 1em; 
+
+      p{
+        padding-bottom: .5em;
+      }
+    }
+
+    .picture{
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      padding: 2.5em 0;
+
+      img{
+        padding: 1em 0;
+      }
+
+    }
+    
+  }
+}
+
+.contact{
+  padding: 6em 0em;
+
+  .title{
+    width: 80%;
+    margin:0 auto;
+    font-size: 3em;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 1px;
+    background:url('../images/title-background.png') no-repeat center bottom;
+    padding-bottom:.8em;
+    margin-bottom:1em;
+    font-family: OSLight;
+
+    // 强制在一行显示
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    span{
+      font-family: OSBold;
+    }
+  }
+
+  .desc{
+    width: 85%;
+    font-family: OSLight;
+    font-size: 1.2em;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 6em;
+  }
+
+  .register{
+    width: 100%;
+
+    .top{
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 1em;
+
+      .item{
+        width: 49%;
+
+        h5{
+          font-size: 1.2em;
+          margin-bottom: .2em;
+          color: #797979;
+
+          sup{
+            color: red;
+            font-size: 100%;
+            top:0
+          }
+        }
+
+        input{
+          width:100%;
+          height:2em;
+          line-height:2em;
+          font-size:1.2em;
+        }
+      }
+    }
+
+    .bottom{
+      width: 100%;
+      margin-bottom: 1em;
+
+      h5{
+        font-size:1.2em;
+        margin-bottom:.2em;
+        color: #797979;
+
+        sup{
+          color:red;
+          font-size:100%;
+          top:0;
+        }
+      }
+
+      textarea{
+        display: block;
+        width:100%;
+        height:14em;
+        font-size:1.2em;
+      }
+    }
+
+    .send{
+      width: 100%;
+      text-align: center;
+
+      button{
+        width: 13em;
+        height: 3em;
+        line-height: 3em;
+        color: #fff;
+        text-transform: uppercase;
+        text-align: center;
+        font-family: OSBlod;
+        font-size: 1.2em;
+        background: #fcac45;
+        border:0px;
+
+        transition: all linear .3s;
+
+        &:hover{
+          transform: translateY(-10px);
+          box-shadow: 0px 20px 10px 1px #d7d7d7;
+        }
+      }
+    }
+  }
+
+  @media screen and (max-width:600px){
+    // 这里的 & 会被替换成外层选择器
+    &{
+      padding:6em 0em 3em;
+
+      .title{
+        font-size:2em;
+      }
+
+      .desc{
+        width:95%;
+      }
+
+      .register{
+        .top{
+          display: block;     // 原本是 flex，改成纵向排列
+
+          .item{
+            width:100%;
+            margin-bottom:1.5em;
+          }
+        }
+
+        .send{
+          text-align: center;
+
+          button{
+            width:16em;
+          }
+        }
+      }
+    }
+  }
+}
+
+.footer{
+  background-color: #111111;
+  padding: 2em 0em;
+  color: #fff;
+
+  .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+  }
+
+  .copyright{
+    font-size: 1.2em;
+    font-family: OSLight;
+    padding: 0 50% 0 0;
+    text-align: center;
+    white-space: nowrap;
+
+    span{
+      font-family: OSBlod;
+    }
+  }
+
+  .link{
+    display: flex;
+    
+
+    .item{
+      width: 3em;
+      height: 3em;
+      border: 2px solid #737373;
+      border-radius: 100%;
+      overflow: hidden;
+      cursor: pointer;
+      transition: all linear .3s;
+      margin-right: .8em;
+      align-content: center;
+
+      &:hover{
+          transform: translateY(-10px);
+          box-shadow: 0px 5px 5px 1px #797979;
+      }
+
+      // 图片与边框一样宽即可填满
+      img{
+          width: 100%;
+      }
+   }
+  }
+
+  @media screen and (max-width:700px) {
+    .container{
+      display: block;
+      
+
+      .copyright, .link{
+        width: 100%;
+        margin-bottom: 1em;      
+      }
+
+      .copyright{
+        text-align: center;
+        white-space: normal;
+        align-content: center;
+        padding: .5em 2em;
+      }
+
+      .link{
+        justify-content: space-around;
+      }
+    }
+    
+  }
+}
+
+.up{
+  width: 70px;
+  height: 70px;
+  position: fixed;
+  bottom: 45px;
+  right: 45px;
+
+  a{
+    width: 100%;
+    height: 100%;  
+  }
+
+  a:hover {
+      animation: up 1s;
+  }
+
+  /*scale3d(x, y, z) 是三维缩放：
+      x → 横向比例
+      y → 纵向比例
+      z → z 轴比例（一般 2D 元素保持 1）*/
+    @keyframes up {
+      from {
+        transform: scale3d(1, 1, 1);
+      }
+    
+      30% {
+        transform: scale3d(1.25, 0.75, 1);
+      }
+    
+      40% {
+        transform: scale3d(0.75, 1.25, 1);
+      }
+    
+      50% {
+        transform: scale3d(1.15, 0.85, 1);
+      }
+    
+      65% {
+        transform: scale3d(.95, 1.05, 1);
+      }
+    
+      75% {
+        transform: scale3d(1.05, .95, 1);
+      }
+    
+      to {
+        transform: scale3d(1, 1, 1);
+      }
+    }
 }

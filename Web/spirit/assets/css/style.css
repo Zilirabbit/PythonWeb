@@ -1,0 +1,506 @@
+html {
+  scroll-behavior: smooth;
+}
+.navbar {
+  position: sticky;
+  left: 0;
+  top: 0;
+  z-index: 10;
+  border-radius: 0px;
+  border: 0px;
+  background: #111111;
+  overflow: hidden;
+  padding: 0.8em 0em;
+  margin-bottom: 0px;
+  width: 100%;
+}
+.navbar .navbar-brand {
+  text-transform: uppercase;
+  font-family: OSBold;
+}
+.navbar .nav {
+  margin: 0px;
+  overflow: hidden;
+}
+.navbar .nav a {
+  text-transform: uppercase;
+  font-family: OSBold;
+  border-bottom: 5px solid transparent;
+  transition: all 0.3s linear;
+}
+.navbar .nav a:hover {
+  border-bottom: 5px solid #fcac45;
+  transform: scale(1.1);
+}
+@media screen and (max-width: 770px) {
+  .navbar .nav a {
+    text-align: center;
+  }
+}
+.banner {
+  background: #111;
+  color: #d5d5d5;
+  text-align: center;
+  padding: 16em 0em 6em;
+  overflow: hidden;
+  background: url(../images/R-C.jpg) no-repeat;
+  background-size: auto;
+}
+.banner .title {
+  font-family: OSBold;
+  text-transform: uppercase;
+  font-size: 3em;
+}
+.banner .title span {
+  color: #fcac45;
+}
+.banner .subtitle {
+  font-family: OSLight;
+  font-size: 1.5em;
+  letter-spacing: 1px;
+  margin-bottom: 15em;
+}
+.banner .subtitle span {
+  font-family: OSBold;
+}
+.banner .more {
+  width: 4em;
+  height: 4em;
+  line-height: 3em;
+  border: 3px solid #d5d5d5;
+  border-radius: 100%;
+  margin: 0 auto;
+  transition: all linear 0.3s;
+}
+.banner .more a {
+  width: 100%;
+  height: 100%;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #fff;
+}
+.banner .more:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 10px 5px #d5d5d5;
+}
+@media screen and (max-width: 700px) {
+  .banner .title {
+    font-size: 2.2em;
+  }
+  .banner .subtitle {
+    font-size: 1.5em;
+  }
+}
+.about {
+  padding: 6em 0em;
+  color: #797979;
+}
+.about .container {
+  display: flex;
+}
+.about .container .left {
+  flex-shrink: 0.5;
+}
+.about .container .right {
+  width: 60%;
+}
+.about .container .right .subject {
+  margin-bottom: 2em;
+}
+.about .container .right .subject .small {
+  font-family: OSLight;
+  font-size: 1.5em;
+  text-transform: uppercase;
+}
+.about .container .right .subject .big {
+  width: 95%;
+  font-family: OSLight;
+  font-size: 2.5em;
+  text-transform: uppercase;
+  color: #000;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.about .container .right .subject .big span:first-child {
+  display: inline-block;
+  padding-bottom: 0.3em;
+  border-bottom: 5px solid #fcac45;
+}
+.about .container .right .subject .big span:last-child {
+  font-family: OSBold;
+}
+.about .container .right .desc {
+  color: #797979;
+  font-size: 1.2em;
+  font-family: OSLtalic;
+  margin-bottom: 2em;
+}
+.about .container .right .list {
+  margin-bottom: 2em;
+}
+.about .container .right .list li {
+  font-size: 1.2em;
+  margin-bottom: 0.3em;
+}
+.about .container .right .list li span:first-child {
+  top: 2px;
+}
+.about .container .right .list li span:last-child {
+  font-family: OSBold;
+}
+.about .container .right .more {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  width: 20em;
+  padding: 1em 2em;
+  border: 1px solid #797979;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all linear 0.3s;
+}
+.about .container .right .more:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 10px 10px #737373;
+}
+.about .container .right .more span:first-child {
+  top: -1px;
+  margin-right: 0.5em;
+}
+.about .container .right .more span:last-child {
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+@media screen and (max-width: 1000px) {
+  .about .container {
+    display: block;
+  }
+  .about .container .left {
+    display: none;
+  }
+  .about .container .right {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 500px) {
+  .about {
+    padding: 3em 0em;
+  }
+  .about .container .right .subject .small {
+    font-size: 1.2em;
+  }
+  .about .container .right .subject .big {
+    font-size: 2em;
+  }
+}
+.team {
+  background: #111111;
+  padding: 6em 0em;
+  color: #fff;
+}
+.team .title {
+  font-size: 3em;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 1px;
+  background: url('../images/title-background.png') no-repeat center bottom;
+  padding-bottom: 0.8em;
+  margin-bottom: 2.5em;
+  font-family: OSLight;
+}
+.team .title span {
+  font-family: OSBold;
+}
+.team .list {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5em;
+}
+.team .list .item {
+  width: 23%;
+}
+.team .list .item .cover {
+  width: 70%;
+  margin: 0 auto;
+  border-radius: 100px;
+  overflow: hidden;
+  margin-bottom: 1em;
+  transition: all linear 0.3s;
+}
+.team .list .item .cover:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 20px 10px 10px #797979;
+}
+.team .list .item .box {
+  text-align: center;
+}
+.team .list .item .box p:first-child {
+  font-size: 1.3em;
+  font-family: OSBold;
+}
+.team .list .item .box p:nth-child(2) {
+  margin-bottom: 2em;
+}
+.team .more {
+  width: 100%;
+  text-align: center;
+}
+.team .more span {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background: #fff;
+  transition: all linear 0.3s;
+  cursor: pointer;
+  margin-right: 1em;
+}
+.team .more span:hover {
+  background: #fcac45;
+}
+@media screen and (max-width: 600px) {
+  .team {
+    padding: 6em 0em 3em;
+  }
+  .team .list {
+    display: block;
+    margin-bottom: 3em;
+  }
+  .team .list .item {
+    width: 100%;
+    display: flex;
+    margin-bottom: 1em;
+  }
+  .team .list .item .cover {
+    border-radius: 0px;
+    width: 50%;
+    margin-right: 2%;
+  }
+  .team .list .item .box {
+    text-align: left;
+  }
+}
+.contact {
+  padding: 6em 0em;
+}
+.contact .title {
+  width: 80%;
+  margin: 0 auto;
+  font-size: 3em;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 1px;
+  background: url('../images/title-background.png') no-repeat center bottom;
+  padding-bottom: 0.8em;
+  margin-bottom: 1em;
+  font-family: OSLight;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.contact .title span {
+  font-family: OSBold;
+}
+.contact .desc {
+  width: 85%;
+  font-family: OSLight;
+  font-size: 1.2em;
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 6em;
+}
+.contact .register {
+  width: 100%;
+}
+.contact .register .top {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1em;
+}
+.contact .register .top .item {
+  width: 49%;
+}
+.contact .register .top .item h5 {
+  font-size: 1.2em;
+  margin-bottom: 0.2em;
+  color: #797979;
+}
+.contact .register .top .item h5 sup {
+  color: red;
+  font-size: 100%;
+  top: 0;
+}
+.contact .register .top .item input {
+  width: 100%;
+  height: 2em;
+  line-height: 2em;
+  font-size: 1.2em;
+}
+.contact .register .bottom {
+  width: 100%;
+  margin-bottom: 1em;
+}
+.contact .register .bottom h5 {
+  font-size: 1.2em;
+  margin-bottom: 0.2em;
+  color: #797979;
+}
+.contact .register .bottom h5 sup {
+  color: red;
+  font-size: 100%;
+  top: 0;
+}
+.contact .register .bottom textarea {
+  display: block;
+  width: 100%;
+  height: 14em;
+  font-size: 1.2em;
+}
+.contact .register .send {
+  width: 100%;
+  text-align: right;
+}
+.contact .register .send button {
+  width: 13em;
+  height: 3em;
+  line-height: 3em;
+  color: #fff;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: OSBold;
+  font-size: 1.2em;
+  background: #fcac45;
+  border: 0px;
+  transition: all linear 0.3s;
+}
+.contact .register .send button:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 20px 10px 1px #d7d7d7;
+}
+@media screen and (max-width: 600px) {
+  .contact {
+    padding: 6em 0em 3em;
+  }
+  .contact .title {
+    font-size: 2em;
+  }
+  .contact .desc {
+    width: 95%;
+  }
+  .contact .register .top {
+    display: block;
+  }
+  .contact .register .top .item {
+    width: 100%;
+    margin-bottom: 1.5em;
+  }
+  .contact .register .send {
+    text-align: center;
+  }
+  .contact .register .send button {
+    width: 16em;
+  }
+}
+.footer {
+  background: #111111;
+  padding: 2em 0em;
+  color: #fff;
+}
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+}
+.footer .container::before,
+.footer .container::after {
+  content: '';
+  display: none;
+}
+.footer .container .copyright {
+  font-size: 1.2em;
+  font-family: OSLight;
+}
+.footer .container .copyright span {
+  font-family: OSBold;
+}
+.footer .container .link {
+  display: flex;
+}
+.footer .container .link .item {
+  width: 3em;
+  height: 3em;
+  border: 2px solid #737373;
+  border-radius: 100px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all linear 0.3s;
+  margin-right: 0.5em;
+}
+.footer .container .link .item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0px 10px 10px 1px #797979;
+}
+.footer .container .link .item img {
+  width: 100%;
+}
+@media screen and (max-width: 700px) {
+  .footer .container {
+    display: block;
+  }
+  .footer .container .copyright,
+  .footer .container .link {
+    width: 100%;
+    margin-bottom: 1em;
+  }
+  .footer .container .copyright {
+    text-align: center;
+  }
+  .footer .container .link {
+    justify-content: space-around;
+  }
+}
+.up {
+  width: 70px;
+  height: 70px;
+  position: fixed;
+  bottom: 45px;
+  right: 45px;
+  /*scale3d(x, y, z) 是三维缩放：
+      x → 横向比例
+      y → 纵向比例
+      z → z 轴比例（一般 2D 元素保持 1）*/
+}
+.up a {
+  width: 100%;
+  height: 100%;
+}
+.up a:hover {
+  animation: up 1s;
+}
+@keyframes up {
+  from {
+    transform: scale3d(1, 1, 1);
+  }
+  30% {
+    transform: scale3d(1.25, 0.75, 1);
+  }
+  40% {
+    transform: scale3d(0.75, 1.25, 1);
+  }
+  50% {
+    transform: scale3d(1.15, 0.85, 1);
+  }
+  65% {
+    transform: scale3d(0.95, 1.05, 1);
+  }
+  75% {
+    transform: scale3d(1.05, 0.95, 1);
+  }
+  to {
+    transform: scale3d(1, 1, 1);
+  }
+}
