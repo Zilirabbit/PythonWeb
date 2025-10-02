@@ -34,5 +34,6 @@
 
 1. 克隆项目到本地  
    ```bash
-   git clone https://github.com/username/responsive-web-demo.git
-   cd responsive-web-demo
+   git clone https://github.com/Zilirabbit/PythonWeb.git
+   cd Web
+   ```
